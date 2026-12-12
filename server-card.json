@@ -5,10 +5,10 @@
   "supportedProtocolVersions": ["2025-06-18", "2025-03-26", "2024-11-05"],
   "serverInfo": {
     "name": "dev.codepdf/codepdf",
-    "title": "CodePDF",
+    "title": "CodePDF — PDF Templates & Code for 23 Libraries (JS/TS, Python, PHP, Rust, Go, C#, Java, Ruby)",
     "version": "2.0.0"
   },
-  "description": "Create PDF templates, JSON Schema and runnable code for 23 PDF libraries across 8 runtimes, with incremental template editing and zero-knowledge encrypted sharing.",
+  "description": "Create PDF templates, Draft 2020-12 JSON Schema, and runnable code for 23 PDF libraries across 8 languages — JS/TS/Node (@react-pdf/renderer, pdf-lib, jsPDF, pdfmake, PDFKit, Puppeteer, Playwright, HTML/CSS), Python (ReportLab, WeasyPrint, fpdf2, xhtml2pdf), PHP (Dompdf, TCPDF, FPDF), Rust (printpdf, lopdf, pdf-writer), Go (gpdf, gofpdf), C#/.NET (QuestPDF), Java (Apache PDFBox), and Ruby (Prawn) — including Charts, SVG Vectors, Multi-Column layouts, Footnotes, empty AcroForm fields, incremental editing, and zero-knowledge encrypted previews.",
   "websiteUrl": "https://codepdf.dev/mcp",
   "documentation": "https://codepdf.dev/mcp",
   "repository": "https://github.com/codepdflabs/codepdf-mcp",

@@ -14,9 +14,24 @@ edit `.pdftemplate` files incrementally, and share zero-knowledge encrypted prev
 
 | Tool | Purpose |
 |---|---|
-| `create_template` | Create a PDF template, data model, JSON Schema and tech-stack-matched runnable code in one call |
-| `edit_template` | Incrementally edit a `.pdftemplate` or bootstrap one from existing PDF code |
+| `create_template` | Create a PDF template (including Charts, SVG Vectors, Multi-Column layouts, Footnotes, tables, KPIs, QR/barcodes, and empty interactive AcroForm fields), data model, Draft 2020-12 JSON Schema and tech-stack-matched runnable code in one call |
+| `edit_template` | Incrementally edit a `.pdftemplate` or bootstrap one from existing PDF code (never pre-fills newly added/modified AcroForm fields) |
 | `share_template` | Create a zero-knowledge encrypted share / live preview link |
+
+## Supported Languages & PDF Libraries (23 Engines across 8 Runtimes)
+
+| Language / Runtime | Supported PDF Libraries |
+|---|---|
+| **JavaScript / TypeScript (Node.js & Browser)** | `@react-pdf/renderer`, `pdf-lib`, `jsPDF`, `pdfmake`, `PDFKit`, `Puppeteer`, `Playwright`, `HTML / Print CSS` |
+| **Python** | `ReportLab`, `WeasyPrint`, `fpdf2`, `xhtml2pdf` |
+| **PHP** | `Dompdf`, `TCPDF`, `FPDF` |
+| **Rust** | `printpdf`, `lopdf`, `pdf-writer` |
+| **Go** | `gpdf`, `gofpdf` |
+| **C# / .NET** | `QuestPDF` |
+| **Java** | `Apache PDFBox` |
+| **Ruby** | `Prawn` |
+
+> **AcroForm Privacy Guarantee:** Interactive AcroForm fields (`FormTextField`, `Checkbox`, `RadioButton`, `Dropdown`, `Signature`) are never pre-filled with sample data or bound to `dataModel` by MCP — they remain empty for the person filling out the PDF.
 
 ## Install
 

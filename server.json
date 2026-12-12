@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.codepdf/codepdf",
-  "title": "CodePDF",
-  "description": "Create PDF templates, JSON Schema and runnable code for 23 PDF libraries across 8 runtimes.",
+  "title": "CodePDF — PDF Templates & Code for 23 Libraries (JS/TS, Python, PHP, Rust, Go, C#, Java, Ruby)",
+  "description": "Create PDF templates & runnable code for React-PDF, pdf-lib, ReportLab, QuestPDF & 19 more engines.",
   "version": "2.0.0",
   "websiteUrl": "https://codepdf.dev/mcp",
   "repository": {
