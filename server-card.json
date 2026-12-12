@@ -31,7 +31,7 @@
     "resources": true,
     "prompts": true
   },
-  "tools": ["create_template", "edit_template", "share_template"],
+  "tools": ["discover_templates", "create_template", "edit_template", "share_template"],
   "resources": [
     "codepdf://templates/catalog",
     "codepdf://libraries/matrix",

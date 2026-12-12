@@ -14,6 +14,7 @@ edit `.pdftemplate` files incrementally, and share zero-knowledge encrypted prev
 
 | Tool | Purpose |
 |---|---|
+| `discover_templates` | Search CodePDF's 100 built-in PDF templates across 17 categories by use case or keywords before building from scratch |
 | `create_template` | Create a PDF template (including Charts, SVG Vectors, Multi-Column layouts, Footnotes, tables, KPIs, QR/barcodes, and empty interactive AcroForm fields), data model, Draft 2020-12 JSON Schema and tech-stack-matched runnable code in one call |
 | `edit_template` | Incrementally edit a `.pdftemplate` or bootstrap one from existing PDF code (never pre-fills newly added/modified AcroForm fields) |
 | `share_template` | Create a zero-knowledge encrypted share / live preview link |

@@ -3,7 +3,7 @@
   "name": "codepdf",
   "title": "CodePDF — Free PDF Templates & 23-Library Code Generator (JS/TS, Python, PHP, Rust, Go, C#, Java, Ruby)",
   "version": "2.0.0",
-  "description": "Focused 3-tool MCP server (create_template, edit_template, share_template) for creating PDF templates (including Charts, SVG Vectors, Multi-Column layouts, Footnotes, tables, QR/barcodes, and empty interactive AcroForm fields) with inferred data models, Draft 2020-12 JSON Schema, and tech-stack-matched runnable code for 23 PDF libraries across 8 languages: JS/TS/Node (@react-pdf/renderer, pdf-lib, jsPDF, pdfmake, PDFKit, Puppeteer, Playwright, HTML/CSS), Python (ReportLab, WeasyPrint, fpdf2, xhtml2pdf), PHP (Dompdf, TCPDF, FPDF), Rust (printpdf, lopdf, pdf-writer), Go (gpdf, gofpdf), C#/.NET (QuestPDF), Java (Apache PDFBox), and Ruby (Prawn).",
+  "description": "Focused 4-tool MCP server (discover_templates, create_template, edit_template, share_template) for discovering 100 built-in templates and creating PDF templates (including Charts, SVG Vectors, Multi-Column layouts, Footnotes, tables, QR/barcodes, and empty interactive AcroForm fields) with inferred data models, Draft 2020-12 JSON Schema, and tech-stack-matched runnable code for 23 PDF libraries across 8 languages: JS/TS/Node (@react-pdf/renderer, pdf-lib, jsPDF, pdfmake, PDFKit, Puppeteer, Playwright, HTML/CSS), Python (ReportLab, WeasyPrint, fpdf2, xhtml2pdf), PHP (Dompdf, TCPDF, FPDF), Rust (printpdf, lopdf, pdf-writer), Go (gpdf, gofpdf), C#/.NET (QuestPDF), Java (Apache PDFBox), and Ruby (Prawn).",
   "homepage": "https://codepdf.dev",
   "documentation": "https://codepdf.dev/mcp",
   "registryName": "dev.codepdf/codepdf",
@@ -36,7 +36,7 @@
     }
   ],
   "capabilities": {
-    "toolsCount": 3,
+    "toolsCount": 4,
     "templatesCount": 100,
     "categoriesCount": 17,
     "targetEnginesCount": 23,
@@ -52,6 +52,7 @@
       "Ruby"
     ],
     "keyTools": [
+      "discover_templates",
       "create_template",
       "edit_template",
       "share_template"
