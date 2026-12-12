@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "supportedProtocolVersions": ["2025-06-18", "2025-03-26", "2024-11-05"],
+  "serverInfo": {
+    "name": "dev.codepdf/codepdf",
+    "title": "CodePDF",
+    "version": "2.0.0"
+  },
+  "description": "Create PDF templates, JSON Schema and runnable code for 23 PDF libraries across 8 runtimes, with incremental template editing and zero-knowledge encrypted sharing.",
+  "websiteUrl": "https://codepdf.dev/mcp",
+  "documentation": "https://codepdf.dev/mcp",
+  "repository": "https://github.com/codepdflabs/codepdf-mcp",
+  "iconUrl": "https://codepdf.dev/icon-192.png",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://mcp.codepdf.dev"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.codepdf.dev" },
+    { "type": "streamable-http", "url": "https://codepdf.dev/api/mcp" }
+  ],
+  "authentication": {
+    "required": false,
+    "schemes": [],
+    "optionalApiKeyHeader": "X-API-Key"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true
+  },
+  "tools": ["create_template", "edit_template", "share_template"],
+  "resources": [
+    "codepdf://templates/catalog",
+    "codepdf://libraries/matrix",
+    "ui://widget/codepdf-preview.html"
+  ],
+  "prompts": ["create-pdf-template", "edit-pdf-template"],
+  "related": {
+    "mcpManifest": "https://codepdf.dev/.well-known/mcp.json",
+    "llmsTxt": "https://codepdf.dev/llms.txt",
+    "skillsIndex": "https://codepdf.dev/.well-known/skills/index.json",
+    "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.codepdf/codepdf"
+  }
+}

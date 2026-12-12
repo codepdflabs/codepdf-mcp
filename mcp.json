@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2025-06-18",
+  "name": "codepdf",
+  "title": "CodePDF — Free PDF Templates & 23-Engine Code Generator",
+  "version": "2.0.0",
+  "description": "Focused 3-tool MCP server (create_template, edit_template, share_template) for creating PDF templates with inferred data models, Draft 2020-12 JSON Schema, tech-stack-matched runnable code across 23 libraries in 8 runtimes, incremental .pdftemplate editing or code-to-template bootstrapping, and zero-knowledge encrypted sharing.",
+  "homepage": "https://codepdf.dev",
+  "documentation": "https://codepdf.dev/mcp",
+  "registryName": "dev.codepdf/codepdf",
+  "serverCard": "https://codepdf.dev/.well-known/mcp/server-card.json",
+  "repository": "https://github.com/codepdflabs/codepdf-mcp",
+  "supportedProtocolVersions": ["2025-06-18", "2025-03-26", "2024-11-05"],
+  "llmsTxt": "https://codepdf.dev/llms.txt",
+  "llmsFullTxt": "https://codepdf.dev/llms-full.txt",
+  "skill": "https://codepdf.dev/skill.md",
+  "skillSubdomain": "https://skill.codepdf.dev",
+  "skillsIndex": "https://codepdf.dev/.well-known/skills/index.json",
+  "transports": [
+    {
+      "type": "streamable-http",
+      "url": "https://codepdf.dev/api/mcp",
+      "methods": ["GET", "POST"],
+      "authentication": {
+        "type": "none",
+        "optionalApiKeyHeader": "X-API-Key"
+      }
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.codepdf.dev",
+      "methods": ["GET", "POST"],
+      "authentication": {
+        "type": "none",
+        "optionalApiKeyHeader": "X-API-Key"
+      }
+    }
+  ],
+  "capabilities": {
+    "toolsCount": 3,
+    "templatesCount": 100,
+    "categoriesCount": 17,
+    "targetEnginesCount": 23,
+    "runtimes": [
+      "Node.js",
+      "Browser",
+      "Python",
+      "PHP",
+      "Rust",
+      "Go",
+      "C# / .NET",
+      "Java",
+      "Ruby"
+    ],
+    "keyTools": [
+      "create_template",
+      "edit_template",
+      "share_template"
+    ],
+    "resources": [
+      "codepdf://templates/catalog",
+      "codepdf://libraries/matrix",
+      "ui://widget/codepdf-preview.html"
+    ],
+    "prompts": [
+      "create-pdf-template",
+      "edit-pdf-template"
+    ]
+  }
+}

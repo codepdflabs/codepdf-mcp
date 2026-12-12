@@ -1,0 +1,73 @@
+# CodePDF MCP Server
+
+Remote [Model Context Protocol](https://modelcontextprotocol.io) server for **CodePDF**: create PDF templates,
+inferred data models, Draft 2020-12 JSON Schema, and runnable code for **23 PDF libraries across 8 runtimes**,
+edit `.pdftemplate` files incrementally, and share zero-knowledge encrypted previews.
+
+- **Endpoint (Streamable HTTP):** `https://mcp.codepdf.dev` (alias: `https://codepdf.dev/api/mcp`)
+- **Auth:** none required (optional `X-API-Key` header for higher limits)
+- **Protocol versions:** 2025-06-18, 2025-03-26, 2024-11-05
+- **MCP Registry name:** `dev.codepdf/codepdf`
+- **Docs:** https://codepdf.dev/mcp
+
+## Tools
+
+| Tool | Purpose |
+|---|---|
+| `create_template` | Create a PDF template, data model, JSON Schema and tech-stack-matched runnable code in one call |
+| `edit_template` | Incrementally edit a `.pdftemplate` or bootstrap one from existing PDF code |
+| `share_template` | Create a zero-knowledge encrypted share / live preview link |
+
+## Install
+
+**Claude Code**
+```bash
+claude mcp add --transport http codepdf https://mcp.codepdf.dev
+```
+
+**Cursor** (`~/.cursor/mcp.json`)
+```json
+{ "mcpServers": { "codepdf": { "url": "https://mcp.codepdf.dev" } } }
+```
+
+**VS Code / GitHub Copilot** (`.vscode/mcp.json`)
+```json
+{ "servers": { "codepdf": { "type": "http", "url": "https://mcp.codepdf.dev" } } }
+```
+
+**OpenAI Codex** (`~/.codex/config.toml`)
+```toml
+[mcp_servers.codepdf]
+url = "https://mcp.codepdf.dev"
+```
+
+**Gemini CLI**
+```bash
+gemini extensions install https://github.com/codepdflabs/codepdf-gemini-extension
+```
+
+**Claude Desktop / claude.ai:** Settings → Connectors → Add custom connector → `https://mcp.codepdf.dev`
+
+## Files in this repository
+
+- `server.json`: official [MCP Registry](https://registry.modelcontextprotocol.io) manifest
+- `server-card.json`: MCP server card (also served at `https://codepdf.dev/.well-known/mcp/server-card.json`)
+- `mcp.json`: discovery manifest (also served at `https://codepdf.dev/.well-known/mcp.json`)
+
+## Other CodePDF repositories
+
+- [`feedback`](https://github.com/codepdflabs/feedback): Public issue tracker, bug reports, feature, library & template requests for CodePDF (https://codepdf.dev).
+- [`codepdf-skill`](https://github.com/codepdflabs/codepdf-skill): CodePDF Agent Skill (SKILL.md) for Claude, Codex, Cursor, Gemini, Copilot and other agents.
+- [`codepdf-claude-plugin`](https://github.com/codepdflabs/codepdf-claude-plugin): CodePDF plugin and marketplace for Claude Code.
+- [`codepdf-cursor-plugin`](https://github.com/codepdflabs/codepdf-cursor-plugin): CodePDF plugin for Cursor (MCP server, rules and skill).
+- [`codepdf-codex-plugin`](https://github.com/codepdflabs/codepdf-codex-plugin): CodePDF plugin for OpenAI Codex (MCP server and skill).
+- [`codepdf-antigravity-plugin`](https://github.com/codepdflabs/codepdf-antigravity-plugin): CodePDF plugin for Google Antigravity (MCP config, rules and skill).
+- [`codepdf-gemini-extension`](https://github.com/codepdflabs/codepdf-gemini-extension): CodePDF extension for Gemini CLI.
+- [`codepdf-vscode`](https://github.com/codepdflabs/codepdf-vscode): CodePDF MCP setup and Copilot instructions for VS Code / GitHub Copilot.
+- [`codepdf-chatgpt-app`](https://github.com/codepdflabs/codepdf-chatgpt-app): CodePDF ChatGPT app: Custom GPT OpenAPI action and Apps SDK widget.
+- [`opencode-codepdf`](https://github.com/codepdflabs/opencode-codepdf): CodePDF plugin for OpenCode.
+- [`pi-codepdf`](https://github.com/codepdflabs/pi-codepdf): CodePDF package for the Pi coding agent.
+
+## License
+
+MIT. The hosted service is subject to the [CodePDF terms](https://codepdf.dev/terms).
