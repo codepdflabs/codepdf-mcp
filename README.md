@@ -73,7 +73,7 @@ gemini extensions install https://github.com/codepdflabs/codepdf-gemini-extensio
 ## Other CodePDF repositories
 
 - [`feedback`](https://github.com/codepdflabs/feedback): Public issue tracker, bug reports, feature, library & template requests for CodePDF (https://codepdf.dev).
-- [`skills`](https://github.com/codepdflabs/skills): Official CodePDF Agent Skills — generate PDF templates and runnable PDF code across 23 PDF libraries in 8 languages.
+- [`agent-skills`](https://github.com/codepdflabs/agent-skills): Official CodePDF Agent Skills — generate PDF templates and runnable PDF code across 23 PDF libraries in 8 languages.
 - [`codepdf-claude-plugin`](https://github.com/codepdflabs/codepdf-claude-plugin): CodePDF plugin and marketplace for Claude Code.
 - [`codepdf-cursor-plugin`](https://github.com/codepdflabs/codepdf-cursor-plugin): CodePDF plugin for Cursor (MCP server, rules and skill).
 - [`codepdf-codex-plugin`](https://github.com/codepdflabs/codepdf-codex-plugin): CodePDF plugin for OpenAI Codex (MCP server and skill).
