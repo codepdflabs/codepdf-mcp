@@ -24,11 +24,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://codepdf.dev/api/mcp"
+      "url": "https://mcp.codepdf.dev"
     },
     {
       "type": "streamable-http",
-      "url": "https://mcp.codepdf.dev"
+      "url": "https://codepdf.dev/api/mcp"
     }
   ]
 }

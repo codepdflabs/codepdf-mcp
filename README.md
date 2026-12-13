@@ -69,6 +69,7 @@ gemini extensions install https://github.com/codepdflabs/codepdf-gemini-extensio
 - `server.json`: official [MCP Registry](https://registry.modelcontextprotocol.io) manifest
 - `server-card.json`: MCP server card (also served at `https://codepdf.dev/.well-known/mcp/server-card.json`)
 - `mcp.json`: discovery manifest (also served at `https://codepdf.dev/.well-known/mcp.json`)
+- `glama.json`: [Glama MCP Directory](https://glama.ai/mcp/servers) maintainer verification manifest
 
 ## Other CodePDF repositories
 
