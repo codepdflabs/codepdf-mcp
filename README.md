@@ -10,6 +10,14 @@ edit `.pdftemplate` files incrementally, and share zero-knowledge encrypted prev
 - **MCP Registry name:** `dev.codepdf/codepdf`
 - **Docs:** https://codepdf.dev/mcp
 
+## Glama MCP Connector & Inspector
+
+[![CodePDF MCP connector](https://glama.ai/mcp/connectors/dev.codepdf/codepdf/badges/score.svg)](https://glama.ai/mcp/connectors/dev.codepdf/codepdf)
+
+View CodePDF on Glama ([MCP Connector](https://glama.ai/mcp/connectors/dev.codepdf/codepdf) · [Server Listing](https://glama.ai/mcp/servers/codepdflabs/codepdf-mcp)) to:
+- Browse all 4 tool schemas and inspect the live quality & uptime score
+- Test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector) before connecting your client
+
 ## Tools
 
 | Tool | Purpose |
