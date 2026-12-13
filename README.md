@@ -44,6 +44,20 @@ View CodePDF on Glama ([MCP Connector](https://glama.ai/mcp/connectors/dev.codep
 
 ## Install
 
+**Cline** (`cline_mcp_settings.json`)
+```json
+{
+  "mcpServers": {
+    "codepdf": {
+      "type": "streamableHttp",
+      "url": "https://mcp.codepdf.dev",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
 **Claude Code**
 ```bash
 claude mcp add --transport http codepdf https://mcp.codepdf.dev
@@ -78,6 +92,8 @@ gemini extensions install https://github.com/codepdflabs/codepdf-gemini-extensio
 - `server-card.json`: MCP server card (also served at `https://codepdf.dev/.well-known/mcp/server-card.json`)
 - `mcp.json`: discovery manifest (also served at `https://codepdf.dev/.well-known/mcp.json`)
 - `glama.json`: [Glama MCP Directory](https://glama.ai/mcp/servers) maintainer verification manifest
+- `llms-install.md`: step-by-step zero-install setup guide for AI agents (including Cline)
+- `logo.png`: 400×400 PNG server icon
 
 ## Other CodePDF repositories
 
